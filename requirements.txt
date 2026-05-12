@@ -1,0 +1,6 @@
+accelerate
+opencc-python-reimplemented
+pywin32
+transformers==4.56.0
+voxcpm
+whisperx
