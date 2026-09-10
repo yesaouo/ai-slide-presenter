@@ -1,6 +1,11 @@
-accelerate
-opencc-python-reimplemented
-pywin32
+accelerate==1.13.0
+funasr==1.3.1
+gradio==6.14.0
+numpy==2.2.6
+opencc-python-reimplemented==0.1.7
+pillow==12.1.1
+pywin32==311
+soundfile==0.13.1
 transformers==4.56.0
-voxcpm
-whisperx
+voxcpm==2.0.2
+whisperx==3.7.4

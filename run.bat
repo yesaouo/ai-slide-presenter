@@ -49,7 +49,7 @@ if errorlevel 1 (
     goto :help
 )
 
-start "" cmd /c "timeout /t 5 >nul & start http://localhost:%PORT%"
+start "" /b cmd /c "for /l %%i in (1,1,120) do @(curl.exe -s --max-time 1 http://127.0.0.1:%PORT% >nul 2>&1 && (start "" http://localhost:%PORT% & exit /b) || timeout /t 1 /nobreak >nul)"
 python app.py --port %PORT%
 set "APP_EXIT=%ERRORLEVEL%"
 
